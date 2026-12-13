@@ -72,6 +72,14 @@ export const vReveal = {
       motionQuery.addListener?.(state.onChange);
     }
 
+    // Anything already on screen at mount stays put: no slide, no delay.
+    const rect = element.getBoundingClientRect();
+    const onScreen = rect.top < window.innerHeight && rect.bottom > 0;
+    if (onScreen) {
+      makeVisible(element);
+      return;
+    }
+
     onMotionPreferenceChange(element, state);
   },
 
