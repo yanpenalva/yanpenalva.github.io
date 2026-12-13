@@ -3,6 +3,8 @@ export default {
     {
       id: 1,
       period: "2023 – 2026",
+      // TODO(result): SISPPPG has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SISPPPG",
       status: "legacy",
       description: "System for managing graduate programs and research projects, similar to SISTEX but focused on academic programs and project tracking.",
@@ -22,6 +24,8 @@ export default {
     {
       id: 3,
       period: "2023 – 2026",
+      // TODO(result): SIPAE has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SIPAE",
       description: "Integrated Student Aid System. Manages scholarships and student benefits.",
       role: "System Architect / Senior Software Engineer / DevOps",
@@ -31,6 +35,8 @@ export default {
     {
       id: 4,
       period: "2023 – 2026",
+      // TODO(result): SIDOC has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SIDOC",
       description: "Document management and administrative workflow system.",
       role: "Senior Software Engineer / DevOps",
@@ -40,6 +46,8 @@ export default {
     {
       id: 5,
       period: "2023 – 2026",
+      // TODO(result): SIGRH has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SIGRH",
       description: "Human Resources Management System for academic and technical staff.",
       role: "Senior Software Engineer / DevOps",
@@ -49,6 +57,8 @@ export default {
     {
       id: 6,
       period: "2023 – 2026",
+      // TODO(result): SIAC has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SIAC",
       description: "Academic and Cultural Activities System. Manages public courses, workshops and events offered by the university.",
       role: "Senior Software Engineer / DevOps",
@@ -58,6 +68,8 @@ export default {
     {
       id: 7,
       period: "2023 – 2026",
+      // TODO(result): SGP has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "SGP",
       description: "Institutional Project Management System.",
       role: "Senior Software Engineer / DevOps",
@@ -85,13 +97,16 @@ export default {
       status: "in-development"
     }
   ],
-  // Periods follow the employment windows on the experience timeline: PRODEB
-  // (Feb 2022 – Sep 2023, Jun 2026 –) and Netra (Sep 2023 – Jun 2026), which
-  // delivered the UEFS systems with UEFS as the client.
+  // TODO(relationship): the site never states who employed whom between UEFS and
+  // Netra Tecnologia, nor that UEFS was Netra's client. The UEFS cards are dated
+  // 2023 – 2026 and the Netra stint Sep 2023 – Jun 2026, so neither order nor
+  // client status is asserted in the copy. Confirm and write it here first.
   infra: [
     {
       id: 1,
       period: "2023 – 2026",
+      // TODO(result): Institutional Login Platform has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "Institutional Login Platform",
       description: "Implemented the university's unified authentication service, enabling login through institutional credentials and centralized access control across all systems.",
       role: "System Architect / Senior Software Engineer",
@@ -110,6 +125,8 @@ export default {
     {
       id: 3,
       period: "2022 – 2023",
+      // TODO(result): FUNDEF Court-Ordered Payments System has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "FUNDEF Court-Ordered Payments System",
       description: "Developed and supported the management of FUNDEF precatory payments for the State of Bahia, ensuring transparency and compliance in resource allocation.",
       role: "Backend Engineer / Data Integration Specialist",
@@ -128,6 +145,8 @@ export default {
     {
       id: 5,
       period: "2023 – 2026",
+      // TODO(result): Internal Container Registry Implementation has no per-card result on the site. The only
+      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "Internal Container Registry Implementation",
       description: "Designed and deployed internal container registries using Harbor to manage and secure Docker images within the organization’s infrastructure.",
       role: "DevOps Engineer / System Administrator",

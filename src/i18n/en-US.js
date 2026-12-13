@@ -84,7 +84,7 @@ export default {
     availability: "Based in Salvador, Brazil.",
     bio1: "I’m a software engineer with 6 years of experience building and evolving enterprise systems, from architecture and infrastructure to performance, maintainability, and software quality.",
     bio2: "Today I’m a Senior Software Engineer at PRODEB, on four fronts: leading the architecture and evolution of SIIC v2 for SECULT-BA, supporting other teams technically, and working in the DevOps and the innovation-and-AI cells — modular design, automated quality, test coverage above 90% and the roadmap about two months ahead of schedule.",
-    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia, where I built seven university systems for UEFS — Netra as employer, UEFS as client — in Laravel and Vue, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
+    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia building Laravel and Vue APIs, and worked on seven university systems for UEFS, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
     bio4: "I also contribute upstream — GNOME Shell support and usage forecasting for ai-usagebar, hook capture and agent-asset backups in ai-memory, an access-control fix in laravel-acl, the DevOps track of the Universidade Livre curriculum — and maintain open-source starter kits built on pinned API contracts. Alongside that I study applied AI, from log anomaly detection to agent context tooling.",
   },
   creds: {
@@ -288,7 +288,7 @@ export default {
       org: "Netra Tecnologia",
       mode: "Remote",
       periodLabel: "Sep 2023 – Sep 2025",
-      summary: "Built Laravel and Vue applications for UEFS — Netra’s client — on PostgreSQL, designing RESTful APIs and microservice-based solutions, with Docker and Kubernetes deployments.",
+      summary: "Built Laravel and Vue applications on PostgreSQL, designing RESTful APIs and microservice-based solutions, with Docker and Kubernetes deployments.",
     },
     prodeb: {
       title: "Software Engineer",
@@ -314,7 +314,7 @@ export default {
   },
   business: {
     enterpriseTitle: "Enterprise Projects",
-    enterpriseHint: "Enterprise systems. The UEFS systems were delivered while employed by Netra Tecnologia (Sep 2023 – Jun 2026): Netra as employer, UEFS as client.",
+    enterpriseHint: "Enterprise systems. The UEFS systems are dated 2023 – 2026.",
     infraTitle: "Infrastructure & API Projects",
     infraHint: "Key contributions to system modernization, authentication, and API orchestration",
     roleLabel: "Role:",

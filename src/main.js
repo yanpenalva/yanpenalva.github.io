@@ -9,4 +9,8 @@ const app = createApp(App);
 
 app.directive("reveal", vReveal);
 app.use(MotionPlugin);
-app.use(router).mount("#app");
+app.use(router);
+
+// Mount only after the first route chunk resolves, so the first paint
+// already contains the page instead of an empty main area.
+router.isReady().then(() => app.mount("#app"));

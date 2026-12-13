@@ -1,0 +1,1 @@
+import{f as o,k as r,i as c}from"./index-HJmcx7Jp.js";function a(){const t=c(!0);let e;const n=()=>{t.value=e.matches};return o(()=>{e=window.matchMedia("(prefers-reduced-motion: reduce)"),n(),e.addEventListener("change",n)}),r(()=>e==null?void 0:e.removeEventListener("change",n)),{reducedMotion:t}}export{a as u};
