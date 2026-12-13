@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from "vue-router";
+import { createMemoryHistory, createRouter, createWebHistory } from "vue-router";
 import { watch } from "vue";
 import { useLocale } from "@/composables/useLocale";
 import routeMetadata from "@/i18n/routeMetadata.json";
@@ -37,8 +37,12 @@ if (typeof window !== "undefined" && window.location.hash.startsWith("#/")) {
   window.history.replaceState(null, "", `${path}${window.location.search}`);
 }
 
+// Prerendering runs in Node, where there is no history API.
+const history =
+  typeof window === "undefined" ? createMemoryHistory() : createWebHistory(import.meta.env.BASE_URL);
+
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history,
   routes,
   scrollBehavior() {
     return { top: 0 };

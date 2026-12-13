@@ -7,7 +7,7 @@
     },
     "scripts": {
         "dev": "vite --port 5000",
-        "build": "vite build && node scripts/generate-seo-pages.mjs",
+        "build": "vite build && vite build --ssr src/entry-server.js --outDir .ssr && node scripts/generate-seo-pages.mjs && rm -rf .ssr",
         "serve": "vite preview",
         "test:magic-cube": "node scripts/check-magic-cube.mjs"
     },

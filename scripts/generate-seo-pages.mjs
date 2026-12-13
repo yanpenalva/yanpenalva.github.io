@@ -15,57 +15,15 @@ const escaped = (value) => String(value)
   .replaceAll("<", "&lt;")
   .replaceAll(">", "&gt;");
 
-// The i18n modules are ESM written as .js; Node treats .js as CommonJS here,
-// so each locale is copied to a temporary .mjs and imported.
-const loadDict = async (locale) => {
-  const raw = await readFile(resolve(root, `src/i18n/${locale}.js`), "utf8");
-  // Inline the JSON metadata import so the module can be loaded standalone.
-  const source = raw.replace(
-    'import routeMetadata from "./routeMetadata.json";',
-    `const routeMetadata = ${JSON.stringify(metadata)};`
-  );
-  const tmp = resolve(root, `.i18n-${locale.replace("-", "")}.mjs`);
-  await writeFile(tmp, source);
-  try {
-    const mod = await import(`${pathToFileURL(tmp).href}?v=${Date.now()}`);
-    return mod.default;
-  } finally {
-    await rm(tmp, { force: true });
-  }
-};
-
-const dicts = Object.fromEntries(await Promise.all(locales.map(async (l) => [l, await loadDict(l)])));
-
-const NAV = [
-  { path: "/about", key: "about" },
-  { path: "/projects", key: "projects" },
-  { path: "/business-projects", key: "business" },
-  { path: "/contact", key: "contact" },
-];
-
-// Static above-the-fold markup written into #app, so the first paint already
-// carries the nav and the hero instead of an empty canvas. Vue replaces it on
-// mount; keep these classes in sync with AppHeader/AppBanner.
-const shellFor = (locale, route) => {
-  const dict = dicts[locale];
-  const home = pathFor("/", locale);
-  const other = locale === "pt-BR" ? "en-US" : "pt-BR";
-  const linkClass =
-    "block border-b border-border py-3 font-sans text-sm font-medium text-muted sm:border-b-0 sm:py-1";
-  const links = NAV.map(
-    (item) =>
-      `<a href="${pathFor(item.path, locale)}" class="${linkClass}">${escaped(dict.nav[item.key])}</a>`
-  ).join("");
-
-  const header = `<header class="border-b border-border"><nav class="mx-auto flex w-full max-w-[1160px] flex-wrap items-center justify-between gap-x-6 px-4 py-4 sm:flex-nowrap sm:px-6 lg:px-6"><a href="${home}" class="shrink-0 font-sans text-lg font-semibold tracking-tight text-text">Yan Penalva</a><div id="primary-navigation" class="order-3 w-full pt-2 sm:order-2 sm:block sm:w-auto sm:flex-1 sm:border-t-0 sm:pt-0"><div class="flex flex-col sm:flex-row sm:items-center sm:justify-center sm:gap-6">${links}</div></div><div class="order-2 flex shrink-0 items-center gap-1 sm:order-3 sm:gap-2"><a href="${pathFor(route.path, other)}" class="p-2 font-mono text-xs uppercase tracking-wide text-muted">${other === "pt-BR" ? "PT" : "EN"}</a></div></nav></header>`;
-
-  if (route.key !== "home") {
-    const heading = route.key === "contact" ? dict.hireTitle : dict.nav[route.key];
-    return `${header}<main class="mx-auto w-full max-w-6xl px-6 py-16"><h1 class="text-4xl font-semibold tracking-tight text-text sm:text-5xl">${escaped(heading)}</h1></main>`;
-  }
-
-  return `${header}<main id="main-content" class="mx-auto w-full max-w-[1160px] px-4 py-8 sm:px-6 sm:py-12"><div class="grid items-start gap-8 lg:grid-cols-2 lg:gap-12"><section class="py-10 sm:py-14 lg:py-20"><p class="font-mono text-sm uppercase tracking-[0.16em] text-muted">${escaped(dict.home.role)}</p><h1 class="mt-5 block text-[clamp(64px,9vw,120px)] font-semibold leading-[.92] tracking-[-.045em] text-text"><span class="block">Yan</span><span class="block">Penalva</span></h1><p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">${escaped(dict.home.heroStatement)}</p><p class="mt-4 max-w-2xl font-mono text-xs uppercase tracking-[0.12em] text-muted">${escaped(dict.home.availability)}</p><div class="mt-8 flex flex-wrap items-center gap-3 sm:mt-10"><a href="${pathFor("/contact", locale)}" class="rounded-md bg-accent px-5 py-3 font-sans text-sm font-medium text-on-accent">${escaped(dict.home.contactButton)}</a></div></section></div></main>`;
-};
+// The SSR bundle renders each route to real HTML at build time, so the static
+// file already carries the page. Build order guarantees the bundle exists.
+const ssrPath = resolve(root, ".ssr/entry-server.mjs");
+let ssrRender;
+try {
+  ssrRender = (await import(pathToFileURL(ssrPath).href)).render;
+} catch (error) {
+  throw new Error(`SSR bundle missing at ${ssrPath} — run the SSR build first (${error.message})`);
+}
 
 const pathFor = (path, locale) => {
   const normalized = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
@@ -79,7 +37,7 @@ const replaceRequired = (html, pattern, replacement, label) => {
   return html.replace(pattern, replacement);
 };
 
-const renderPage = (route, locale) => {
+const renderPage = async (route, locale) => {
   const page = metadata.locales[locale][route.key];
   assert.ok(page?.title && page?.description, `Missing ${locale} SEO metadata for ${route.key}`);
 
@@ -114,11 +72,13 @@ const renderPage = (route, locale) => {
 
   assert.ok(html.includes(`<link rel="alternate" hreflang="pt-BR" href="${urlFor(route.path, "pt-BR")}" />`));
 
+  const appHtml = await ssrRender(pathFor(route.path, locale), locale);
+
   return replaceRequired(
     html,
     /<div id="app"><\/div>/,
-    `<div id="app">${shellFor(locale, route)}</div>`,
-    "app shell"
+    `<div id="app">${appHtml}</div>`,
+    "prerendered app"
   );
 };
 
@@ -126,7 +86,7 @@ for (const route of metadata.pages) {
   for (const locale of locales) {
     const routePath = pathFor(route.path, locale).replace(/^\/+|\/+$/g, "");
     const outputPath = resolve(root, "docs", routePath, "index.html");
-    const html = renderPage(route, locale);
+    const html = await renderPage(route, locale);
     await mkdir(dirname(outputPath), { recursive: true });
     await writeFile(outputPath, html);
     assert.equal(await readFile(outputPath, "utf8"), html);

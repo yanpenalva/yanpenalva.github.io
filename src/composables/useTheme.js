@@ -11,6 +11,7 @@ try {
 }
 
 function applyTheme(value) {
+  if (typeof document === "undefined") return;
   const root = document.documentElement;
   root.classList.toggle("dark", value === "dark");
   root.style.colorScheme = value;
