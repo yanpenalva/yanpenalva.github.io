@@ -4,7 +4,7 @@ import HeroPanel from "@/components/home/HeroPanel.vue";
 import FeaturedBento from "@/components/home/FeaturedBento.vue";
 import ResultCases from "@/components/home/ResultCases.vue";
 import HomeMetrics from "@/components/home/HomeMetrics.vue";
-import AIOSSStrip from "@/components/home/AIOSSStrip.vue";
+import ProjectList from "@/components/home/ProjectList.vue";
 import ExperienceTimeline from "@/components/home/ExperienceTimeline.vue";
 import ContactCTA from "@/components/home/ContactCTA.vue";
 </script>
@@ -18,7 +18,20 @@ import ContactCTA from "@/components/home/ContactCTA.vue";
     <HomeMetrics class="mt-6 sm:mt-8" />
     <FeaturedBento class="mt-16 sm:mt-24" />
     <ResultCases class="mt-20 sm:mt-28" />
-    <AIOSSStrip class="mt-16 sm:mt-24" />
+    <ProjectList
+      class="mt-16 sm:mt-24"
+      title-key="home.contributionsTitle"
+      hint-key="home.contributionsHint"
+      :ids="[26, 23, 24, 25]"
+    />
+    <ProjectList
+      class="mt-16 sm:mt-24"
+      title-key="home.personalTitle"
+      hint-key="home.personalHint"
+      :ids="[13, 14, 12, 15]"
+      all-href="https://github.com/yanpenalva"
+      all-label-key="home.personalAll"
+    />
     <ExperienceTimeline class="mt-20 sm:mt-28" />
     <ContactCTA class="mt-16 sm:mt-24" />
   </main>

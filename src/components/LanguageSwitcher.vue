@@ -1,20 +1,16 @@
 <script setup>
 import { useLocale } from "@/composables/useLocale";
-import { useRoute, useRouter } from "vue-router";
+import { useRoute } from "vue-router";
 
-const { locale, setLocale, t } = useLocale();
+const { locale, t } = useLocale();
 const route = useRoute();
-const router = useRouter();
 
+// A full navigation keeps the URL as the locale's single source of truth,
+// so the toggle and the prerendered /pt pages always agree.
 const toggleLocale = () => {
   const nextLocale = locale.value === "en-US" ? "pt-BR" : "en-US";
   const path = route.path.replace(/^\/pt(?:-br)?(?=\/|$)/i, "") || "/";
-  setLocale(nextLocale);
-  router.push({
-    path: nextLocale === "pt-BR" ? `/pt${path}` : path,
-    query: route.query,
-    hash: route.hash,
-  });
+  window.location.assign(nextLocale === "pt-BR" ? `/pt${path}` : path);
 };
 </script>
 

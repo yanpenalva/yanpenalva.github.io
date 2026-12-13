@@ -25,7 +25,7 @@ export default {
   home: {
     role: "Senior Software Engineer",
     heroStatement: "I build backend systems, distributed services, applied AI and the DevOps that keeps them running.",
-    availability: "Based in Salvador, Brazil. Open to remote roles worldwide and relocation. Backend, AI engineering and forward deployed roles.",
+    availability: "Based in Salvador, Brazil.",
     trace: {
       label: "Conceptual delivery model",
       summary: "A request enters, the system executes, and observation closes the loop.",
@@ -39,6 +39,11 @@ export default {
     resumePt: "Resume (PT-BR)",
     resumeEn: "Resume (EN-US)",
     featuredTitle: "Selected work",
+    contributionsTitle: "Open source contributions",
+    contributionsHint: "Pull requests merged by upstream maintainers.",
+    personalTitle: "Personal projects",
+    personalHint: "Repositories on github.com/yanpenalva.",
+    personalAll: "All repositories on GitHub",
     aiOssTitle: "AI & open source",
     openProject: "View project",
     metricsAriaLabel: "Experience and project metrics",
@@ -76,10 +81,10 @@ export default {
   about: {
     metricsExperience: "Years of experience",
     metricsProjects: "Projects completed",
-    availability: "Based in Salvador, Brazil. Open to remote roles worldwide and relocation. Backend, AI engineering and forward deployed roles.",
+    availability: "Based in Salvador, Brazil.",
     bio1: "I’m a software engineer with 6 years of experience building and evolving enterprise systems, from architecture and infrastructure to performance, maintainability, and software quality.",
-    bio2: "Today I’m a Senior Software Engineer at PRODEB, leading the architecture and evolution of SIIC v2 for SECULT Bahia, with modular design, automated quality, and AI-assisted development workflows.",
-    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia building Laravel and Vue APIs, and earlier shipped seven production university systems at UEFS, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
+    bio2: "Today I’m a Senior Software Engineer at PRODEB, on four fronts: leading the architecture and evolution of SIIC v2 for SECULT-BA, supporting other teams technically, and working in the DevOps and the innovation-and-AI cells — modular design, automated quality, test coverage above 90% and the roadmap about two months ahead of schedule.",
+    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia building Laravel and Vue APIs, and earlier worked on seven university systems at UEFS, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
     bio4: "I also contribute upstream — GNOME Shell support and usage forecasting for ai-usagebar, hook capture and agent-asset backups in ai-memory, an access-control fix in laravel-acl, the DevOps track of the Universidade Livre curriculum — and maintain open-source starter kits built on pinned API contracts. Alongside that I study applied AI, from log anomaly detection to agent context tooling.",
   },
   creds: {
@@ -269,7 +274,7 @@ export default {
       org: "PRODEB",
       mode: "On-site",
       periodLabel: "Jun 2026 – Present",
-      summary: "Leading the architecture and evolution of SIIC v2 for SECULT-BA: modular design and Clean Architecture with Laravel, Vue.js, PostgreSQL and Redis; DevOps with Docker, Kubernetes (cluster setup and migration), CI/CD and GNU/Linux; AI-assisted and context engineering workflows adopted across teams; test coverage above 90% with the roadmap about two months ahead of schedule."
+      summary: "Four fronts: leading the architecture and evolution of SIIC v2 for SECULT-BA (modular design and Clean Architecture with Laravel, Vue.js, PostgreSQL and Redis); technical support to other teams; the DevOps cell (Docker, Kubernetes cluster setup and migration, CI/CD, GNU/Linux); and the innovation-and-AI cell (AI-assisted and context engineering workflows adopted across teams). Test coverage above 90%, roadmap about two months ahead of schedule."
     },
     "netra-senior": {
       title: "Senior Software Engineer",
@@ -379,6 +384,7 @@ export default {
         title: "SAC Bahia API Orchestration",
         role: "Backend Engineer / API Specialist",
         description: "Participated in the development of APIs and orchestration layer that manage appointments and services for the SAC Bahia network (Prodeb).",
+        outcome: "API response times down 70% through caching and query refactoring.",
       },
       "3": {
         title: "FUNDEF Court-Ordered Payments System",
@@ -389,6 +395,7 @@ export default {
         title: "CI/CD Pipelines Modernization",
         role: "DevOps Engineer",
         description: "Created and modernized Jenkins and GitLab CI pipelines to automate deployment, testing, and code quality checks across multiple projects.",
+        outcome: "Deployment time down 80% through automated pipelines.",
       },
       "5": {
         title: "Internal Container Registry Implementation",
@@ -430,7 +437,6 @@ export default {
     location: "Salvador, Bahia, Brazil",
     whatsappMessage: "Hi, Yan! I saw your portfolio and would like to talk.",
     timezone: "UTC−3 · America/Bahia",
-    modality: "Preferred: remote · open to on-site/hybrid · available for relocation if needed",
     whatsappLabel: "WhatsApp",
   },
   hireTitle: "Let's build something reliable.",

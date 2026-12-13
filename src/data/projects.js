@@ -147,7 +147,6 @@ const projects = [
         id: 23,
         title: "ai-usagebar — GNOME Shell & forecast",
         category: "Open Source",
-        reach: "801★",
         description:
             "Two merged PRs on the ai-usagebar Waybar widget: the GNOME Shell 42–44 legacy tree, and projected pace with trend sparklines.",
         href: "https://github.com/akitaonrails/ai-usagebar/pulls?q=is%3Apr+author%3Ayanpenalva",
@@ -156,7 +155,6 @@ const projects = [
         id: 24,
         title: "laravel-acl — access control",
         category: "Open Source",
-        reach: "145k downloads",
         description: "Permission bug fixed upstream and shipped in v11.1.1.",
         href: "https://github.com/yajra/laravel-acl/pull/54",
     },
@@ -164,7 +162,6 @@ const projects = [
         id: 26,
         title: "ai-memory — agent memory",
         category: "Open Source",
-        reach: "16k★",
         description:
             "Six merged PRs on the agent memory tool: agent-asset backups, a hook retry budget that survives short deadlines, ledger paging and search filters.",
         href: "https://github.com/akitaonrails/ai-memory/pulls?q=is%3Apr+author%3Ayanpenalva",
@@ -173,7 +170,6 @@ const projects = [
         id: 25,
         title: "Universidade Livre — DevOps track",
         category: "Open Source",
-        reach: "21k★",
         description:
             "Authored the DevOps track of the Universidade Livre computer science curriculum.",
         href: "https://github.com/Universidade-Livre/ciencia-da-computacao/blob/main/specializations/devops.md",

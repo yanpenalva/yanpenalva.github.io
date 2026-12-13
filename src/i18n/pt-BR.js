@@ -25,7 +25,7 @@ export default {
   home: {
     role: "Engenheiro de Software Sênior",
     heroStatement: "Construo sistemas de backend, serviços distribuídos, IA aplicada e o DevOps que os mantém de pé.",
-    availability: "Baseado em Salvador, Brasil. Aberto a vagas remotas no exterior e relocação. Backend, engenharia de IA e forward deployed.",
+    availability: "Baseado em Salvador, Brasil.",
     trace: {
       label: "Modelo conceitual de entrega",
       summary: "Uma requisição entra, o sistema executa e a observação fecha o ciclo.",
@@ -39,6 +39,11 @@ export default {
     resumePt: "Currículo (PT-BR)",
     resumeEn: "Currículo (EN-US)",
     featuredTitle: "Trabalhos selecionados",
+    contributionsTitle: "Contribuições open source",
+    contributionsHint: "Pull requests mergeados pelos mantenedores dos projetos.",
+    personalTitle: "Projetos pessoais",
+    personalHint: "Repositórios em github.com/yanpenalva.",
+    personalAll: "Todos os repositórios no GitHub",
     aiOssTitle: "IA e código aberto",
     openProject: "Ver projeto",
     metricsAriaLabel: "Indicadores de experiência e projetos",
@@ -76,10 +81,10 @@ export default {
   about: {
     metricsExperience: "Anos de experiência",
     metricsProjects: "Projetos concluídos",
-    availability: "Baseado em Salvador, Brasil. Aberto a vagas remotas no exterior e relocação. Backend, engenharia de IA e forward deployed.",
+    availability: "Baseado em Salvador, Brasil.",
     bio1: "Sou engenheiro de software com 6 anos de experiência construindo e evoluindo sistemas corporativos, da arquitetura e infraestrutura ao desempenho, à manutenibilidade e à qualidade de software.",
-    bio2: "Hoje sou Engenheiro de Software Sênior na PRODEB, liderando a arquitetura e evolução do SIIC v2 para a SECULT Bahia, com design modular, qualidade automatizada e fluxos de desenvolvimento assistido por IA.",
-    bio3: "Antes de voltar à PRODEB, passei três anos na Netra Tecnologia construindo APIs em Laravel e Vue, e antes entreguei sete sistemas universitários em produção na UEFS, além de trabalho DevOps com Docker, Kubernetes e GNU/Linux.",
+    bio2: "Hoje sou Engenheiro de Software Sênior na PRODEB, em quatro frentes: liderando a arquitetura e evolução do SIIC v2 para a SECULT-BA, dando apoio técnico a outros times, e atuando nas células de DevOps e de inovação e construção com IA — design modular, qualidade automatizada, cobertura acima de 90% e roadmap cerca de dois meses adiantado.",
+    bio3: "Antes de voltar à PRODEB, passei três anos na Netra Tecnologia construindo APIs em Laravel e Vue, e antes atuei em sete sistemas universitários na UEFS, além de trabalho DevOps com Docker, Kubernetes e GNU/Linux.",
     bio4: "Também contribuo upstream — suporte a GNOME Shell e previsão de uso no ai-usagebar, captura de hooks e backup de assets no ai-memory, correção de controle de acesso no laravel-acl, a trilha de DevOps do currículo da Universidade Livre — e mantenho starter kits open source com contrato de API fixado. Em paralelo, estudo IA aplicada, de detecção de anomalias em logs a ferramentas de contexto para agentes.",
   },
   creds: {
@@ -269,7 +274,7 @@ export default {
       org: "PRODEB",
       mode: "Presencial",
       periodLabel: "Jun 2026 – Atual",
-      summary: "Liderando a arquitetura e evolução do SIIC v2 para a SECULT-BA: design modular e Clean Architecture com Laravel, Vue.js, PostgreSQL e Redis; DevOps com Docker, Kubernetes (criação e migração de clusters), CI/CD e GNU/Linux; fluxos de desenvolvimento assistido por IA e engenharia de contexto adotados pelas equipes; cobertura de testes acima de 90%, com o roadmap cerca de dois meses adiantado."
+      summary: "Quatro frentes: liderando a arquitetura e evolução do SIIC v2 para a SECULT-BA (design modular e Clean Architecture com Laravel, Vue.js, PostgreSQL e Redis); apoio técnico a outros times; a célula de DevOps (Docker, criação e migração de clusters Kubernetes, CI/CD, GNU/Linux); e a célula de inovação e construção com IA (fluxos assistidos por IA e engenharia de contexto adotados pelas equipes). Cobertura de testes acima de 90%, roadmap cerca de dois meses adiantado."
     },
     "netra-senior": {
       title: "Engenheiro de Software Sênior",
@@ -379,6 +384,7 @@ export default {
         title: "Orquestração das APIs do SAC Bahia",
         role: "Engenheiro de Backend / Especialista em APIs",
         description: "Participei do desenvolvimento das APIs e da camada de orquestração que gerenciam agendamentos e serviços para a rede SAC Bahia (Prodeb).",
+        outcome: "Tempo de resposta das APIs 70% menor com cache e refatoração de consultas.",
       },
       "3": {
         title: "Sistema de Pagamento dos Precatórios do FUNDEF",
@@ -389,6 +395,7 @@ export default {
         title: "Modernização de Pipelines de CI/CD",
         role: "Engenheiro DevOps",
         description: "Criei e modernizei pipelines de CI no Jenkins e no GitLab para automatizar implantação, testes e verificações de qualidade de código em diversos projetos.",
+        outcome: "Tempo de deploy 80% menor com pipelines automatizados.",
       },
       "5": {
         title: "Implementação de Registro Interno de Contêineres",
@@ -430,7 +437,6 @@ export default {
     location: "Salvador/BA - Brasil",
     whatsappMessage: "Olá, Yan! Vi seu portfólio e gostaria de conversar.",
     timezone: "UTC−3 · America/Bahia",
-    modality: "Preferência: remoto · aceito presencial/híbrido · disponível para realocação se necessário",
     whatsappLabel: "WhatsApp",
   },
   hireTitle: "Vamos construir algo confiável.",

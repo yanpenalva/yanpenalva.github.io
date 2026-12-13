@@ -108,20 +108,11 @@ const updateMetadata = (route) => {
   setAlternate("x-default", absoluteUrl(pathForLocale(route.path, "en-US")));
 };
 
-router.beforeEach((to, from) => {
+// The URL is the source of truth for the locale: navigation changes the
+// language, and no redirect loop can fight the language toggle.
+router.beforeEach((to) => {
   const targetLocale = /^\/pt(?:-br)?(?:\/|$)/i.test(to.path) ? "pt-BR" : "en-US";
-  if (!from.matched.length) {
-    setLocale(targetLocale);
-    return;
-  }
-
-  if (locale.value === "pt-BR" && targetLocale === "en-US") {
-    return { path: pathForLocale(to.path, "pt-BR"), query: to.query, hash: to.hash, replace: true };
-  }
-  if (locale.value === "en-US" && targetLocale === "pt-BR") {
-    return { path: pathForLocale(to.path, "en-US"), query: to.query, hash: to.hash, replace: true };
-  }
-  setLocale(targetLocale);
+  if (locale.value !== targetLocale) setLocale(targetLocale);
 });
 
 router.afterEach((to) => updateMetadata(to));

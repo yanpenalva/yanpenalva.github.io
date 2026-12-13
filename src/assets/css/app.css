@@ -99,15 +99,6 @@ body {
 		transition: border-color 180ms ease, transform 180ms ease;
 	}
 
-	.route-enter-active,
-	.route-leave-active {
-		transition: opacity 150ms ease;
-	}
-
-	.route-enter-from,
-	.route-leave-to {
-		opacity: 0;
-	}
 }
 
 @media (prefers-reduced-motion: reduce) {

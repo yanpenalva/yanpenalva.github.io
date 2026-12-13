@@ -16,7 +16,8 @@ const { href: whatsappHref } = useWhatsApp();
 const emailContact = contacts.find((contact) => contact.icon === "mail");
 const timeline = ref(null);
 const activeExperienceId = ref(experience[0]?.id);
-const initialMotion = { opacity: 0, y: 12 };
+// Content is painted immediately; the slide runs without hiding it.
+const initialMotion = { opacity: 1, y: 12 };
 const finalMotion = { opacity: 1, y: 0 };
 let experienceObserver;
 

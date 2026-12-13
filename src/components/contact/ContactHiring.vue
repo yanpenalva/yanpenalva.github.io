@@ -89,7 +89,7 @@ const faqIds = [1, 2, 3];
           {{ t("contact.location") }}
         </p>
         <p class="mt-2 text-sm leading-relaxed text-muted">
-          {{ t("contact.timezone") }} · {{ t("contact.modality") }}
+          {{ t("contact.timezone") }}
         </p>
       </div>
     </section>

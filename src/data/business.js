@@ -85,41 +85,55 @@ export default {
       status: "in-development"
     }
   ],
+  // TODO: the periods below come from the PRODEB (Feb 2022 – Sep 2023, Jun 2026 –)
+  // and Netra (Sep 2023 – Jun 2026) windows on the experience timeline. The site
+  // does not state, per case, which employer ran it or whether UEFS was the client
+  // of Netra — confirm the relationship and replace this comment with the real text.
   infra: [
     {
       id: 1,
+      period: "2023 – 2026",
       title: "Institutional Login Platform",
       description: "Implemented the university's unified authentication service, enabling login through institutional credentials and centralized access control across all systems.",
       role: "System Architect / Senior Software Engineer",
-      tech: "OAuth2, Laravel, Vue 3, SSO, Keycloak"
+      tech: "OAuth2, Laravel, Vue 3, SSO, Keycloak",
+      reference: "Internal system (no public URL)",
     },
     {
       id: 2,
+      period: "2022 – 2023",
       title: "SAC Bahia API Orchestration",
       description: "Participated in the development of APIs and orchestration layer that manage appointments and services for the SAC Bahia network (Prodeb).",
       role: "Backend Engineer / API Specialist",
-      tech: "Laravel, Laravel Octane, PostgreSQL, Redis"
+      tech: "Laravel, Laravel Octane, PostgreSQL, Redis",
+      reference: "Internal system (no public URL)",
     },
     {
       id: 3,
+      period: "2022 – 2023",
       title: "FUNDEF Court-Ordered Payments System",
       description: "Developed and supported the management of FUNDEF precatory payments for the State of Bahia, ensuring transparency and compliance in resource allocation.",
       role: "Backend Engineer / Data Integration Specialist",
-      tech: "Laravel, PostgreSQL, REST APIs, Data Pipelines"
+      tech: "Laravel, PostgreSQL, REST APIs, Data Pipelines",
+      reference: "Internal system (no public URL)",
     },
     {
       id: 4,
+      period: "2022 – 2026",
       title: "CI/CD Pipelines Modernization",
       description: "Created and modernized Jenkins and GitLab CI pipelines to automate deployment, testing, and code quality checks across multiple projects.",
       role: "DevOps Engineer",
-      tech: "Jenkins, GitLab CI, Docker, SonarQube, Shell scripting"
+      tech: "Jenkins, GitLab CI, Docker, SonarQube, Shell scripting",
+      reference: "Internal system (no public URL)",
     },
     {
       id: 5,
+      period: "2023 – 2026",
       title: "Internal Container Registry Implementation",
       description: "Designed and deployed internal container registries using Harbor to manage and secure Docker images within the organization’s infrastructure.",
       role: "DevOps Engineer / System Administrator",
-      tech: "Harbor, Docker, Nginx, LDAP, SSL"
+      tech: "Harbor, Docker, Nginx, LDAP, SSL",
+      reference: "Internal system (no public URL)",
     }
   ]
 };

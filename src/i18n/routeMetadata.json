@@ -10,23 +10,23 @@
     "en-US": {
       "home": {
         "title": "Yan Penalva — Senior Software Engineer",
-        "description": "Senior Software Engineer in Salvador, Brazil. Backend, distributed systems, applied AI and DevOps. Open to remote roles worldwide and relocation."
+        "description": "Senior Software Engineer in Salvador, Brazil. Backend, distributed systems, applied AI and DevOps."
       },
       "about": {
         "title": "About — Yan Penalva, Senior Software Engineer",
-        "description": "Senior Software Engineer with 6+ years in backend, distributed systems, applied AI and DevOps."
+        "description": "Senior Software Engineer in Salvador, Brazil, working on backend, distributed systems, applied AI and DevOps."
       },
       "projects": {
-        "title": "Projects — Yan Penalva",
-        "description": "Selected projects by Yan Penalva."
+        "title": "Projects — Yan Penalva, Senior Software Engineer",
+        "description": "Selected work by Yan Penalva: backend, distributed systems, applied AI and DevOps."
       },
       "business": {
-        "title": "Business — Yan Penalva",
-        "description": "Enterprise systems and infrastructure work."
+        "title": "Business — Yan Penalva, Senior Software Engineer",
+        "description": "Client and company systems Yan Penalva built and led, with the infrastructure behind them."
       },
       "contact": {
-        "title": "Contact — Yan Penalva",
-        "description": "Contact Yan Penalva."
+        "title": "Contact — Yan Penalva, Senior Software Engineer",
+        "description": "Contact Yan Penalva: backend, distributed systems, applied AI and DevOps."
       },
       "notFound": {
         "title": "Not found — Yan Penalva",
@@ -39,23 +39,23 @@
     "pt-BR": {
       "home": {
         "title": "Yan Penalva — Engenheiro de Software Sênior",
-        "description": "Engenheiro de Software Sênior em Salvador, Brasil. Backend, sistemas distribuídos, IA aplicada e DevOps. Aberto a vagas remotas no exterior e relocação."
+        "description": "Engenheiro de Software Sênior em Salvador, Brasil. Backend, sistemas distribuídos, IA aplicada e DevOps."
       },
       "about": {
         "title": "Sobre — Yan Penalva, Engenheiro de Software Sênior",
-        "description": "Engenheiro de Software Sênior com 6+ anos em backend, sistemas distribuídos, IA aplicada e DevOps."
+        "description": "Engenheiro de Software Sênior em Salvador, Brasil, atuando em backend, sistemas distribuídos, IA aplicada e DevOps."
       },
       "projects": {
-        "title": "Projetos — Yan Penalva",
-        "description": "Projetos selecionados por Yan Penalva."
+        "title": "Projetos — Yan Penalva, Engenheiro de Software Sênior",
+        "description": "Trabalhos selecionados de Yan Penalva: backend, sistemas distribuídos, IA aplicada e DevOps."
       },
       "business": {
-        "title": "Empresarial — Yan Penalva",
-        "description": "Sistemas corporativos e trabalho de infraestrutura."
+        "title": "Empresarial — Yan Penalva, Engenheiro de Software Sênior",
+        "description": "Sistemas de clientes e de empresa que Yan Penalva construiu e liderou, com a infraestrutura por trás."
       },
       "contact": {
-        "title": "Contato — Yan Penalva",
-        "description": "Contato Yan Penalva."
+        "title": "Contato — Yan Penalva, Engenheiro de Software Sênior",
+        "description": "Contato de Yan Penalva: backend, sistemas distribuídos, IA aplicada e DevOps."
       },
       "notFound": {
         "title": "Página não encontrada — Yan Penalva",

@@ -5,7 +5,8 @@ import { useMotionPreference } from "@/composables/useMotionPreference";
 
 const { t } = useLocale();
 const { reducedMotion } = useMotionPreference();
-const initialMotion = { opacity: 0, y: 12 };
+// Content is painted immediately; the slide runs without hiding it.
+const initialMotion = { opacity: 1, y: 12 };
 const finalMotion = { opacity: 1, y: 0 };
 </script>
 

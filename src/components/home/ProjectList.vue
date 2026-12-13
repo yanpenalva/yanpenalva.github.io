@@ -4,11 +4,18 @@ import { useLocale } from "@/composables/useLocale";
 import projects from "@/data/projects";
 import { isValidHttpUrl } from "@/utils/urls";
 
+const props = defineProps({
+  titleKey: { type: String, required: true },
+  hintKey: { type: String, default: "" },
+  ids: { type: Array, required: true },
+  allHref: { type: String, default: "" },
+  allLabelKey: { type: String, default: "" }
+});
+
 const { t } = useLocale();
-const projectIds = [26, 23, 24, 25, 17, 14, 12, 15];
 
 const cards = computed(() =>
-  projectIds
+  props.ids
     .map((id) => {
       const project = projects.find((entry) => entry.id === id);
       if (!project) return null;
@@ -19,7 +26,7 @@ const cards = computed(() =>
         description: t(`projects.items.${id}.description`),
         tags: [
           t(`projects.categories.${project.category}`),
-          ...(project.reach || project.language ? [project.reach || project.language] : [])
+          ...(project.language ? [project.language] : [])
         ],
         href: isValidHttpUrl(project.href) ? project.href : ""
       };
@@ -30,7 +37,10 @@ const cards = computed(() =>
 
 <template>
   <section v-reveal class="space-y-6">
-    <h2 class="text-2xl font-semibold tracking-tight text-text sm:text-3xl">{{ t("home.aiOssTitle") }}</h2>
+    <div class="space-y-2">
+      <h2 class="text-2xl font-semibold tracking-tight text-text sm:text-3xl">{{ t(titleKey) }}</h2>
+      <p v-if="hintKey" class="max-w-3xl leading-relaxed text-muted">{{ t(hintKey) }}</p>
+    </div>
     <ul class="border-y border-border">
       <li v-for="card in cards" :key="card.key" class="border-b border-border last:border-b-0">
         <a
@@ -55,5 +65,12 @@ const cards = computed(() =>
         </div>
       </li>
     </ul>
+    <a
+      v-if="allHref && allLabelKey"
+      :href="allHref"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-block font-mono text-xs uppercase tracking-wide text-accent hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >{{ t(allLabelKey) }} ↗</a>
   </section>
 </template>
