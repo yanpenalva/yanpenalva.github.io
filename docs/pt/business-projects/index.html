@@ -30,20 +30,9 @@
     <title>Empresarial — Yan Penalva, Engenheiro de Software Sênior</title>
 
     <style>
-      /* Boot shell: the SPA paints nothing until the bundle parses, so the page
-         keeps its canvas colour and a name placeholder instead of white. */
+      /* The prerendered shell inside #app carries the first paint. */
       html { background: #f5f4ef; }
       html.dark { background: #101110; }
-      #app:empty { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-      #app:empty::before {
-        content: "Yan Penalva";
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-        font-size: 12px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: #555b55;
-      }
-      html.dark #app:empty::before { color: #b4bab4; }
     </style>
     <script type="module" crossorigin src="/assets/index-B8Qj-kpU.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CMPeL1Eg.css">
@@ -55,7 +44,7 @@
             Please
             enable it to continue.</strong>
     </noscript>
-    <div id="app"></div>
+    <div id="app"><header class="border-b border-border"><nav class="mx-auto flex w-full max-w-[1160px] flex-wrap items-center justify-between gap-x-6 px-4 py-4 sm:flex-nowrap sm:px-6 lg:px-6"><a href="/pt/" class="shrink-0 font-sans text-lg font-semibold tracking-tight text-text">Yan Penalva</a><div id="primary-navigation" class="order-3 w-full pt-2 sm:order-2 sm:block sm:w-auto sm:flex-1 sm:border-t-0 sm:pt-0"><div class="flex flex-col sm:flex-row sm:items-center sm:justify-center sm:gap-6"><a href="/pt/about/" class="block border-b border-border py-3 font-sans text-sm font-medium text-muted sm:border-b-0 sm:py-1">Sobre</a><a href="/pt/projects/" class="block border-b border-border py-3 font-sans text-sm font-medium text-muted sm:border-b-0 sm:py-1">Projetos</a><a href="/pt/business-projects/" class="block border-b border-border py-3 font-sans text-sm font-medium text-muted sm:border-b-0 sm:py-1">Empresarial</a><a href="/pt/contact/" class="block border-b border-border py-3 font-sans text-sm font-medium text-muted sm:border-b-0 sm:py-1">Contato</a></div></div><div class="order-2 flex shrink-0 items-center gap-1 sm:order-3 sm:gap-2"><a href="/business-projects/" class="p-2 font-mono text-xs uppercase tracking-wide text-muted">EN</a></div></nav></header><main class="mx-auto w-full max-w-6xl px-6 py-16"><h1 class="text-4xl font-semibold tracking-tight text-text sm:text-5xl">Empresarial</h1></main></div>
 </body>
 
 </html>

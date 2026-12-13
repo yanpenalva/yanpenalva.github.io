@@ -30,20 +30,9 @@
     <title>Yan Penalva — Senior Software Engineer</title>
 
     <style>
-      /* Boot shell: the SPA paints nothing until the bundle parses, so the page
-         keeps its canvas colour and a name placeholder instead of white. */
+      /* The prerendered shell inside #app carries the first paint. */
       html { background: #f5f4ef; }
       html.dark { background: #101110; }
-      #app:empty { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-      #app:empty::before {
-        content: "Yan Penalva";
-        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-        font-size: 12px;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: #555b55;
-      }
-      html.dark #app:empty::before { color: #b4bab4; }
     </style>
   </head>
 
