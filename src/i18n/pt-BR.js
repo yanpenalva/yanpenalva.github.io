@@ -84,7 +84,7 @@ export default {
     availability: "Baseado em Salvador, Brasil.",
     bio1: "Sou engenheiro de software com 6 anos de experiência construindo e evoluindo sistemas corporativos, da arquitetura e infraestrutura ao desempenho, à manutenibilidade e à qualidade de software.",
     bio2: "Hoje sou Engenheiro de Software Sênior na PRODEB, em quatro frentes: liderando a arquitetura e evolução do SIIC v2 para a SECULT-BA, dando apoio técnico a outros times, e atuando nas células de DevOps e de inovação e construção com IA — design modular, qualidade automatizada, cobertura acima de 90% e roadmap cerca de dois meses adiantado.",
-    bio3: "Antes de voltar à PRODEB, passei três anos na Netra Tecnologia construindo APIs em Laravel e Vue, e atuei em sete sistemas universitários para a UEFS, além de trabalho DevOps com Docker, Kubernetes e GNU/Linux.",
+    bio3: "Antes de voltar à PRODEB, passei três anos na Netra Tecnologia, onde construí sete sistemas universitários para a UEFS — Netra como empregadora, UEFS como cliente — em Laravel e Vue, além de trabalho DevOps com Docker, Kubernetes e GNU/Linux.",
     bio4: "Também contribuo upstream — suporte a GNOME Shell e previsão de uso no ai-usagebar, captura de hooks e backup de assets no ai-memory, correção de controle de acesso no laravel-acl, a trilha de DevOps do currículo da Universidade Livre — e mantenho starter kits open source com contrato de API fixado. Em paralelo, estudo IA aplicada, de detecção de anomalias em logs a ferramentas de contexto para agentes.",
   },
   creds: {
@@ -288,7 +288,7 @@ export default {
       org: "Netra Tecnologia",
       mode: "Remoto",
       periodLabel: "Set 2023 – Set 2025",
-      summary: "Construiu aplicações em Laravel e Vue sobre PostgreSQL, projetando APIs RESTful e soluções baseadas em microsserviços.",
+      summary: "Construiu aplicações em Laravel e Vue para a UEFS — cliente da Netra — sobre PostgreSQL, projetando APIs RESTful e soluções baseadas em microsserviços.",
     },
     prodeb: {
       title: "Engenheiro de Software",
@@ -314,7 +314,7 @@ export default {
   },
   business: {
     enterpriseTitle: "Projetos Corporativos",
-    enterpriseHint: "Sistemas corporativos. Os sistemas da UEFS estão datados de 2023 a 2026.",
+    enterpriseHint: "Sistemas corporativos. Os sistemas da UEFS foram entregues enquanto empregado pela Netra Tecnologia (set/2023 – jun/2026): Netra como empregadora, UEFS como cliente.",
     infraTitle: "Projetos de Infraestrutura e API",
     infraHint: "Principais contribuições em modernização de sistemas, autenticação e orquestração de APIs",
     roleLabel: "Cargo:",
@@ -329,6 +329,7 @@ export default {
         title: "SISPPPG",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema para gerenciamento de programas de pós-graduação e projetos de pesquisa, semelhante ao SISTEX, mas com foco em programas acadêmicos e acompanhamento de projetos.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "2": {
         title: "SISTEX",
@@ -340,26 +341,31 @@ export default {
         title: "SIPAE",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema Integrado de Auxílio Estudantil. Gerencia bolsas e benefícios estudantis.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "4": {
         title: "SIDOC",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de gestão de documentos e fluxo de trabalho administrativo.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "5": {
         title: "SIGRH",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Gestão de Recursos Humanos para servidores acadêmicos e técnicos.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "6": {
         title: "SIAC",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Atividades Acadêmicas e Culturais. Gerencia cursos, oficinas e eventos abertos ao público oferecidos pela universidade.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "7": {
         title: "SGP",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Gestão de Projetos Institucionais.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "8": {
         title: "SIIC v2",

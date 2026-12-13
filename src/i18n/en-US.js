@@ -84,7 +84,7 @@ export default {
     availability: "Based in Salvador, Brazil.",
     bio1: "I’m a software engineer with 6 years of experience building and evolving enterprise systems, from architecture and infrastructure to performance, maintainability, and software quality.",
     bio2: "Today I’m a Senior Software Engineer at PRODEB, on four fronts: leading the architecture and evolution of SIIC v2 for SECULT-BA, supporting other teams technically, and working in the DevOps and the innovation-and-AI cells — modular design, automated quality, test coverage above 90% and the roadmap about two months ahead of schedule.",
-    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia building Laravel and Vue APIs, and worked on seven university systems for UEFS, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
+    bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia, where I built seven university systems for UEFS — Netra as employer, UEFS as client — in Laravel and Vue, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
     bio4: "I also contribute upstream — GNOME Shell support and usage forecasting for ai-usagebar, hook capture and agent-asset backups in ai-memory, an access-control fix in laravel-acl, the DevOps track of the Universidade Livre curriculum — and maintain open-source starter kits built on pinned API contracts. Alongside that I study applied AI, from log anomaly detection to agent context tooling.",
   },
   creds: {
@@ -191,12 +191,10 @@ export default {
     items: {
       "1": {
         title: "PHPenalva",
-        description: "PHPenalva is a lightweight PHP framework designed for developing web applications and straightforward APIs. It provides a streamlined structure and essential tools to facilitate rapid development and efficient code management.",
-      },
+        description: "PHPenalva is a lightweight PHP framework designed for developing web applications and straightforward APIs. It provides a streamlined structure and essential tools to facilitate rapid development and efficient code management.",      },
       "5": {
         title: "API Laravel IBGE",
-        description: "A Rest API querying IBGE with CRUD and unit tests.",
-      },
+        description: "A Rest API querying IBGE with CRUD and unit tests.",      },
       "8": {
         title: "PHPenalva URL Shortener",
         description: "A sleek, efficient URL shortening tool built with the PHPenalva microframework.",
@@ -288,7 +286,7 @@ export default {
       org: "Netra Tecnologia",
       mode: "Remote",
       periodLabel: "Sep 2023 – Sep 2025",
-      summary: "Built Laravel and Vue applications on PostgreSQL, designing RESTful APIs and microservice-based solutions, with Docker and Kubernetes deployments.",
+      summary: "Built Laravel and Vue applications for UEFS — Netra’s client — on PostgreSQL, designing RESTful APIs and microservice-based solutions, with Docker and Kubernetes deployments.",
     },
     prodeb: {
       title: "Software Engineer",
@@ -314,7 +312,7 @@ export default {
   },
   business: {
     enterpriseTitle: "Enterprise Projects",
-    enterpriseHint: "Enterprise systems. The UEFS systems are dated 2023 – 2026.",
+    enterpriseHint: "Enterprise systems. The UEFS systems were delivered while employed by Netra Tecnologia (Sep 2023 – Jun 2026): Netra as employer, UEFS as client.",
     infraTitle: "Infrastructure & API Projects",
     infraHint: "Key contributions to system modernization, authentication, and API orchestration",
     roleLabel: "Role:",
@@ -329,6 +327,7 @@ export default {
         title: "SISPPPG",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "System for managing graduate programs and research projects, similar to SISTEX but focused on academic programs and project tracking.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "2": {
         title: "SISTEX",
@@ -340,26 +339,31 @@ export default {
         title: "SIPAE",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "Integrated Student Aid System. Manages scholarships and student benefits.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "4": {
         title: "SIDOC",
         role: "Senior Software Engineer / DevOps",
         description: "Document management and administrative workflow system.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "5": {
         title: "SIGRH",
         role: "Senior Software Engineer / DevOps",
         description: "Human Resources Management System for academic and technical staff.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "6": {
         title: "SIAC",
         role: "Senior Software Engineer / DevOps",
         description: "Academic and Cultural Activities System. Manages public courses, workshops and events offered by the university.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "7": {
         title: "SGP",
         role: "Senior Software Engineer / DevOps",
         description: "Institutional Project Management System.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "8": {
         title: "SIIC v2",
