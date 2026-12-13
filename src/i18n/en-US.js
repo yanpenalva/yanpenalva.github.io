@@ -327,43 +327,43 @@ export default {
         title: "SISPPPG",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "System for managing graduate programs and research projects, similar to SISTEX but focused on academic programs and project tracking.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Runs the graduate program and research project records the university reports on."
       },
       "2": {
         title: "SISTEX",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "University Extension System. Manages projects, plans and activity reports.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Carries 43 extension programs and 122 projects — the university’s link to the community."
       },
       "3": {
         title: "SIPAE",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "Integrated Student Aid System. Manages scholarships and student benefits.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Student aid in one system: housing, emergency support and Mais Futuro, from eligibility to payment."
       },
       "4": {
         title: "SIDOC",
         role: "Senior Software Engineer / DevOps",
         description: "Document management and administrative workflow system.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Replaced e-mail-based documentation in UEFS selection processes; live since September 2024."
       },
       "5": {
         title: "SIGRH",
         role: "Senior Software Engineer / DevOps",
         description: "Human Resources Management System for academic and technical staff.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Staff records, processes and REDA contracts in one system, sourced from RH Bahia."
       },
       "6": {
         title: "SIAC",
         role: "Senior Software Engineer / DevOps",
         description: "Academic and Cultural Activities System. Manages public courses, workshops and events offered by the university.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Runs CUCA’s workshop lottery, enrolment, fee waivers and finances end to end."
       },
       "7": {
         title: "SGP",
         role: "Senior Software Engineer / DevOps",
         description: "Institutional Project Management System.",
-        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
+                outcome: "Every software and process request from UEFS units in one queue, with metrics for the EPP."
       },
       "8": {
         title: "SIIC v2",

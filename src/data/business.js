@@ -87,8 +87,12 @@ export default {
   ],
   // Confirmed by the owner: the UEFS systems were delivered while employed by
   // Netra Tecnologia (Sep 2023 – Jun 2026) — Netra as employer, UEFS as client.
-  // Periods follow those two windows. Every card below now carries a result
-  // that either exists in the copy or was supplied by the owner; none invented.
+  // Periods follow those two windows.
+  //
+  // What each system does comes from UEFS/AEI (https://aei.uefs.br/sistemas/).
+  // The 43 programs and 122 projects in the SISTEX card are from UEFS/PROEX
+  // (https://www.uefs.br/modules/conteudo/conteudo.php?conteudo=76).
+  // The suite-level "80% deploy" figure stays on the CI/CD Infrastructure card.
   infra: [
     {
       id: 1,

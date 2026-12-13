@@ -329,43 +329,43 @@ export default {
         title: "SISPPPG",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema para gerenciamento de programas de pós-graduação e projetos de pesquisa, semelhante ao SISTEX, mas com foco em programas acadêmicos e acompanhamento de projetos.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Gere os registros de programas de pós-graduação e projetos de pesquisa que a universidade reporta."
       },
       "2": {
         title: "SISTEX",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Extensão Universitária. Gerencia projetos, planos e relatórios de atividades.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Carrega 43 programas e 122 projetos de extensão — a ligação da universidade com a comunidade."
       },
       "3": {
         title: "SIPAE",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema Integrado de Auxílio Estudantil. Gerencia bolsas e benefícios estudantis.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Assistência estudantil em um sistema: moradia, auxílio emergencial e Mais Futuro, da elegibilidade ao pagamento."
       },
       "4": {
         title: "SIDOC",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de gestão de documentos e fluxo de trabalho administrativo.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Substituiu o envio de documentação por e-mail nos processos seletivos da UEFS; no ar desde setembro de 2024."
       },
       "5": {
         title: "SIGRH",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Gestão de Recursos Humanos para servidores acadêmicos e técnicos.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Prontuário, processos e contratos REDA dos servidores em um sistema, com dados do RH Bahia."
       },
       "6": {
         title: "SIAC",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Atividades Acadêmicas e Culturais. Gerencia cursos, oficinas e eventos abertos ao público oferecidos pela universidade.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Gere o sorteio, as matrículas, as isenções e as finanças das oficinas do CUCA de ponta a ponta."
       },
       "7": {
         title: "SGP",
         role: "Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Gestão de Projetos Institucionais.",
-        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
+                outcome: "Toda solicitação de software e processo das unidades da UEFS em uma fila, com métricas para o EPP."
       },
       "8": {
         title: "SIIC v2",
