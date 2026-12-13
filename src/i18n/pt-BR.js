@@ -70,7 +70,7 @@ export default {
       action: "cache Redis/Elasticsearch, otimização de queries, pipelines GitLab CI com SonarQube e Docker",
       metric: "+45%",
       metricLabel: "desempenho das APIs",
-      resultRest: "+80% deploys"
+      resultRest: "−80% tempo de deploy"
     },
     siic: {
       problem: "sistema legado a evoluir",
@@ -281,7 +281,7 @@ export default {
       org: "Netra Tecnologia",
       mode: "Remoto",
       periodLabel: "Set 2025 – Jun 2026",
-      summary: "Melhorou o desempenho das APIs em 45% com cache e otimização de consultas e liderou a automação de CI/CD, aumentando os deploys em 80%.",
+      summary: "Melhorou o desempenho das APIs em 45% com cache e otimização de consultas e liderou a automação de CI/CD, reduzindo em 80% o tempo médio de deploy.",
     },
     netra: {
       title: "Engenheiro de Software",
@@ -403,7 +403,7 @@ export default {
         title: "Modernização de Pipelines de CI/CD",
         role: "Engenheiro DevOps",
         description: "Criei e modernizei pipelines de CI no Jenkins e no GitLab para automatizar implantação, testes e verificações de qualidade de código em diversos projetos.",
-        outcome: "Tempo de deploy 80% menor com pipelines automatizados.",
+        outcome: "Redução de 80% no tempo médio de deploy com pipelines automatizados.",
       },
       "5": {
         title: "Implementação de Registro Interno de Contêineres",

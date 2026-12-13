@@ -16,7 +16,7 @@ export default [
     mode: "Remote",
     period: { start: "2025-09", end: "2026-06" },
     summary:
-      "Improved API performance by 45% through caching and query optimization, and led CI/CD automation that increased deployments by 80%.",
+      "Improved API performance by 45% through caching and query optimization, and led CI/CD automation that reduced average deployment time by 80%.",
     tags: ["Laravel", "Vue", "PostgreSQL", "CI/CD", "Kubernetes"]
   },
   {
