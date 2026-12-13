@@ -24,7 +24,8 @@ export default {
   routes: routeMetadata.locales["en-US"],
   home: {
     role: "Senior Software Engineer",
-    heroStatement: "I build web systems and applied AI, and contribute to open-source software.",
+    heroStatement: "I build backend systems, distributed services, applied AI and the DevOps that keeps them running.",
+    availability: "Based in Salvador, Brazil. Open to remote roles worldwide and relocation. Backend, AI engineering and forward deployed roles.",
     trace: {
       label: "Conceptual delivery model",
       summary: "A request enters, the system executes, and observation closes the loop.",
@@ -75,6 +76,7 @@ export default {
   about: {
     metricsExperience: "Years of experience",
     metricsProjects: "Projects completed",
+    availability: "Based in Salvador, Brazil. Open to remote roles worldwide and relocation. Backend, AI engineering and forward deployed roles.",
     bio1: "I’m a software engineer with 6 years of experience building and evolving enterprise systems, from architecture and infrastructure to performance, maintainability, and software quality.",
     bio2: "Today I’m a Senior Software Engineer at PRODEB, leading the architecture and evolution of SIIC v2 for SECULT Bahia, with modular design, automated quality, and AI-assisted development workflows.",
     bio3: "Before returning to PRODEB, I spent three years at Netra Tecnologia building Laravel and Vue APIs, and earlier shipped seven production university systems at UEFS, alongside DevOps work with Docker, Kubernetes and GNU/Linux.",
@@ -269,12 +271,19 @@ export default {
       periodLabel: "Jun 2026 – Present",
       summary: "Leading the architecture and evolution of SIIC v2 for SECULT-BA: modular design and Clean Architecture with Laravel, Vue.js, PostgreSQL and Redis; DevOps with Docker, Kubernetes (cluster setup and migration), CI/CD and GNU/Linux; AI-assisted and context engineering workflows adopted across teams; test coverage above 90% with the roadmap about two months ahead of schedule."
     },
-    netra: {
+    "netra-senior": {
       title: "Senior Software Engineer",
       org: "Netra Tecnologia",
       mode: "Remote",
-      periodLabel: "Sep 2023 – Jun 2026",
+      periodLabel: "Sep 2025 – Jun 2026",
       summary: "Improved API performance by 45% through caching and query optimization, and led CI/CD automation that increased deployments by 80%.",
+    },
+    netra: {
+      title: "Software Engineer",
+      org: "Netra Tecnologia",
+      mode: "Remote",
+      periodLabel: "Sep 2023 – Sep 2025",
+      summary: "Built Laravel and Vue applications on PostgreSQL, designing RESTful APIs and microservice-based solutions, with Docker and Kubernetes deployments.",
     },
     prodeb: {
       title: "Software Engineer",

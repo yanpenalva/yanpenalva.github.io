@@ -20,6 +20,9 @@ const bioParagraphs = [1, 2, 3, 4];
         class="about-bio-reveal text-lg leading-relaxed text-text"
         :style="{ '--cascade-delay': `${index * 120}ms` }"
       >{{ t(`about.bio${id}`) }}</p>
+      <p class="font-mono text-xs uppercase tracking-[0.12em] text-muted">
+        {{ t("about.availability") }}
+      </p>
     </div>
   </div>
 </template>

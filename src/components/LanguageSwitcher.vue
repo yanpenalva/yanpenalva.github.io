@@ -8,10 +8,10 @@ const router = useRouter();
 
 const toggleLocale = () => {
   const nextLocale = locale.value === "en-US" ? "pt-BR" : "en-US";
-  const path = route.path.replace(/^\/pt-br(?=\/|$)/i, "") || "/";
+  const path = route.path.replace(/^\/pt(?:-br)?(?=\/|$)/i, "") || "/";
   setLocale(nextLocale);
   router.push({
-    path: nextLocale === "pt-BR" ? `/pt-br${path}` : path,
+    path: nextLocale === "pt-BR" ? `/pt${path}` : path,
     query: route.query,
     hash: route.hash,
   });

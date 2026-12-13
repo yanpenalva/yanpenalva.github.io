@@ -9,7 +9,7 @@ const isLocale = (value) => Object.prototype.hasOwnProperty.call(dicts, value);
 
 const localeFromPath = () => {
   if (typeof window === "undefined") return "en-US";
-  return /^\/pt-br(?:\/|$)/i.test(window.location.pathname) ? "pt-BR" : "en-US";
+  return /^\/pt(?:-br)?(?:\/|$)/i.test(window.location.pathname) ? "pt-BR" : "en-US";
 };
 
 const persist = (value) => {

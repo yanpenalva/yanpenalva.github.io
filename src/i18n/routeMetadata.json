@@ -9,12 +9,12 @@
   "locales": {
     "en-US": {
       "home": {
-        "title": "Yan Penalva — Software Engineer",
-        "description": "Yan Penalva — Software Engineer portfolio. Projects, experience and contact."
+        "title": "Yan Penalva — Senior Software Engineer",
+        "description": "Senior Software Engineer in Salvador, Brazil. Backend, distributed systems, applied AI and DevOps. Open to remote roles worldwide and relocation."
       },
       "about": {
-        "title": "About — Yan Penalva",
-        "description": "About Yan Penalva: experience and background."
+        "title": "About — Yan Penalva, Senior Software Engineer",
+        "description": "Senior Software Engineer with 6+ years in backend, distributed systems, applied AI and DevOps."
       },
       "projects": {
         "title": "Projects — Yan Penalva",
@@ -38,12 +38,12 @@
     },
     "pt-BR": {
       "home": {
-        "title": "Yan Penalva — Engenheiro de Software",
-        "description": "Portfólio de Yan Penalva — Engenheiro de Software. Projetos, experiência e contato."
+        "title": "Yan Penalva — Engenheiro de Software Sênior",
+        "description": "Engenheiro de Software Sênior em Salvador, Brasil. Backend, sistemas distribuídos, IA aplicada e DevOps. Aberto a vagas remotas no exterior e relocação."
       },
       "about": {
-        "title": "Sobre — Yan Penalva",
-        "description": "Sobre Yan Penalva: experiência e trajetória."
+        "title": "Sobre — Yan Penalva, Engenheiro de Software Sênior",
+        "description": "Engenheiro de Software Sênior com 6+ anos em backend, sistemas distribuídos, IA aplicada e DevOps."
       },
       "projects": {
         "title": "Projetos — Yan Penalva",

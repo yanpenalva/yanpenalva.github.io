@@ -10,14 +10,24 @@ export default [
     tags: ["PHP", "Laravel", "Vue.js", "PostgreSQL", "Redis", "Docker", "Kubernetes", "CI/CD", "GNU/Linux"]
   },
   {
-    id: "netra",
+    id: "netra-senior",
     title: "Senior Software Engineer",
     org: "Netra Tecnologia",
     mode: "Remote",
-    period: { start: "2023-09", end: "2026-06" },
+    period: { start: "2025-09", end: "2026-06" },
     summary:
       "Improved API performance by 45% through caching and query optimization, and led CI/CD automation that increased deployments by 80%.",
     tags: ["Laravel", "Vue", "PostgreSQL", "CI/CD", "Kubernetes"]
+  },
+  {
+    id: "netra",
+    title: "Software Engineer",
+    org: "Netra Tecnologia",
+    mode: "Remote",
+    period: { start: "2023-09", end: "2025-09" },
+    summary:
+      "Built Laravel and Vue applications on PostgreSQL, designing RESTful APIs and microservice-based solutions.",
+    tags: ["Laravel", "Vue", "PostgreSQL", "Docker", "Kubernetes"]
   },
   {
     id: "prodeb",

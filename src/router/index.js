@@ -15,7 +15,7 @@ const routes = [
   ...routeMetadata.pages.map(({ path, key }) => ({
     path,
     name: key,
-    alias: `/pt-br${path === "/" ? "/" : path}`,
+    alias: [`/pt${path === "/" ? "/" : path}`, `/pt-br${path === "/" ? "/" : path}`],
     component: components[key],
     meta: { i18n: key },
   })),
@@ -33,7 +33,7 @@ if (typeof window !== "undefined" && window.location.hash.startsWith("#/")) {
   try {
     if (window.localStorage.getItem("locale") === "pt-BR") legacyLocale = "pt-BR";
   } catch {}
-  const path = legacyLocale === "pt-BR" ? `/pt-br${legacyPath}` : legacyPath;
+  const path = legacyLocale === "pt-BR" ? `/pt${legacyPath}` : legacyPath;
   window.history.replaceState(null, "", `${path}${window.location.search}`);
 }
 
@@ -49,9 +49,9 @@ const SITE_URL = "https://penalva.me";
 const { locale, setLocale, t } = useLocale();
 
 const pathForLocale = (routePath, targetLocale) => {
-  const path = routePath.replace(/^\/pt-br(?=\/|$)/i, "") || "/";
+  const path = routePath.replace(/^\/pt(?:-br)?(?=\/|$)/i, "") || "/";
   const normalizedPath = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
-  return targetLocale === "pt-BR" ? `/pt-br${normalizedPath}` : normalizedPath;
+  return targetLocale === "pt-BR" ? `/pt${normalizedPath}` : normalizedPath;
 };
 
 const absoluteUrl = (path) => new URL(path, SITE_URL).href;
@@ -109,7 +109,7 @@ const updateMetadata = (route) => {
 };
 
 router.beforeEach((to, from) => {
-  const targetLocale = /^\/pt-br(?:\/|$)/i.test(to.path) ? "pt-BR" : "en-US";
+  const targetLocale = /^\/pt(?:-br)?(?:\/|$)/i.test(to.path) ? "pt-BR" : "en-US";
   if (!from.matched.length) {
     setLocale(targetLocale);
     return;

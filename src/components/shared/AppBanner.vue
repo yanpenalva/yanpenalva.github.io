@@ -16,6 +16,9 @@ const { t } = useLocale();
       <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
         {{ t("home.heroStatement") }}
       </p>
+      <p class="mt-4 max-w-2xl font-mono text-xs uppercase tracking-[0.12em] text-muted">
+        {{ t("home.availability") }}
+      </p>
     </div>
     <div class="mt-8 flex flex-wrap items-center gap-3 sm:mt-10">
       <router-link

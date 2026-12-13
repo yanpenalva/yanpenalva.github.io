@@ -24,7 +24,8 @@ export default {
   routes: routeMetadata.locales["pt-BR"],
   home: {
     role: "Engenheiro de Software Sênior",
-    heroStatement: "Desenvolvo sistemas web e soluções de IA e contribuo com software de código aberto.",
+    heroStatement: "Construo sistemas de backend, serviços distribuídos, IA aplicada e o DevOps que os mantém de pé.",
+    availability: "Baseado em Salvador, Brasil. Aberto a vagas remotas no exterior e relocação. Backend, engenharia de IA e forward deployed.",
     trace: {
       label: "Modelo conceitual de entrega",
       summary: "Uma requisição entra, o sistema executa e a observação fecha o ciclo.",
@@ -75,6 +76,7 @@ export default {
   about: {
     metricsExperience: "Anos de experiência",
     metricsProjects: "Projetos concluídos",
+    availability: "Baseado em Salvador, Brasil. Aberto a vagas remotas no exterior e relocação. Backend, engenharia de IA e forward deployed.",
     bio1: "Sou engenheiro de software com 6 anos de experiência construindo e evoluindo sistemas corporativos, da arquitetura e infraestrutura ao desempenho, à manutenibilidade e à qualidade de software.",
     bio2: "Hoje sou Engenheiro de Software Sênior na PRODEB, liderando a arquitetura e evolução do SIIC v2 para a SECULT Bahia, com design modular, qualidade automatizada e fluxos de desenvolvimento assistido por IA.",
     bio3: "Antes de voltar à PRODEB, passei três anos na Netra Tecnologia construindo APIs em Laravel e Vue, e antes entreguei sete sistemas universitários em produção na UEFS, além de trabalho DevOps com Docker, Kubernetes e GNU/Linux.",
@@ -269,12 +271,19 @@ export default {
       periodLabel: "Jun 2026 – Atual",
       summary: "Liderando a arquitetura e evolução do SIIC v2 para a SECULT-BA: design modular e Clean Architecture com Laravel, Vue.js, PostgreSQL e Redis; DevOps com Docker, Kubernetes (criação e migração de clusters), CI/CD e GNU/Linux; fluxos de desenvolvimento assistido por IA e engenharia de contexto adotados pelas equipes; cobertura de testes acima de 90%, com o roadmap cerca de dois meses adiantado."
     },
-    netra: {
+    "netra-senior": {
       title: "Engenheiro de Software Sênior",
       org: "Netra Tecnologia",
       mode: "Remoto",
-      periodLabel: "Set 2023 – Jun 2026",
+      periodLabel: "Set 2025 – Jun 2026",
       summary: "Melhorou o desempenho das APIs em 45% com cache e otimização de consultas e liderou a automação de CI/CD, aumentando os deploys em 80%.",
+    },
+    netra: {
+      title: "Engenheiro de Software",
+      org: "Netra Tecnologia",
+      mode: "Remoto",
+      periodLabel: "Set 2023 – Set 2025",
+      summary: "Construiu aplicações em Laravel e Vue sobre PostgreSQL, projetando APIs RESTful e soluções baseadas em microsserviços.",
     },
     prodeb: {
       title: "Engenheiro de Software",

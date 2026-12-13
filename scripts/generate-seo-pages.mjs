@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
-const siteUrl = "https://penalva.me";
+const siteUrl = "https://www.penalva.me";
 const metadata = JSON.parse(await readFile(resolve(root, "src/i18n/routeMetadata.json"), "utf8"));
 const locales = Object.keys(metadata.locales);
 const sourceHtml = await readFile(resolve(root, "docs/index.html"), "utf8");
@@ -17,7 +17,7 @@ const escaped = (value) => String(value)
 
 const pathFor = (path, locale) => {
   const normalized = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
-  return locale === "pt-BR" ? `/pt-br${normalized}` : normalized;
+  return locale === "pt-BR" ? `/pt${normalized}` : normalized;
 };
 
 const urlFor = (path, locale) => new URL(pathFor(path, locale), siteUrl).href;
@@ -73,6 +73,19 @@ for (const route of metadata.pages) {
     await writeFile(outputPath, html);
     assert.equal(await readFile(outputPath, "utf8"), html);
   }
+}
+
+// Legacy `/pt-br/…` URLs keep resolving: every page is rewritten as a
+// redirect stub that points at its `/pt/…` canonical and stays out of the index.
+const legacyPrefix = "pt-br";
+for (const route of metadata.pages) {
+  const routePath = pathFor(route.path, "pt-BR").replace(/^\/+|\/+$/g, "");
+  const legacyPath = routePath.replace(/^pt/, legacyPrefix);
+  const canonical = urlFor(route.path, "pt-BR");
+  const outputPath = resolve(root, "docs", legacyPath, "index.html");
+  const stub = `<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8" />\n<title>${escaped(metadata.locales["pt-BR"][route.key].title)}</title>\n<link rel="canonical" href="${canonical}" />\n<meta name="robots" content="noindex, follow" />\n<meta http-equiv="refresh" content="0; url=${canonical}" />\n</head>\n<body>\n<a href="${canonical}">${escaped(canonical)}</a>\n</body>\n</html>\n`;
+  await mkdir(dirname(outputPath), { recursive: true });
+  await writeFile(outputPath, stub);
 }
 
 const sitemap = [
