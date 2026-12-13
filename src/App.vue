@@ -9,7 +9,7 @@ const { t } = useLocale();
 </script>
 
 <template>
-  <div :class="theme" class="font-sans antialiased">
+  <div class="font-sans antialiased">
     <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:text-on-accent">{{ t("common.skipToContent") }}</a>
     <AppHeader />
     <router-view v-slot="{ Component }">
