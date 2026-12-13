@@ -37,12 +37,12 @@ const bioParagraphs = [1, 2, 3, 4];
 }
 
 @keyframes portrait-reveal {
-  from { clip-path: inset(0 100% 0 0 round 1rem); opacity: 0; transform: translateX(-.75rem); }
+  from { clip-path: inset(0 0 0 0 round 1rem); opacity: 1; transform: translateX(-.75rem); }
   to { clip-path: inset(0 0 0 0 round 1rem); opacity: 1; transform: translateX(0); }
 }
 
 @keyframes bio-reveal {
-  from { opacity: 0; transform: translateY(.5rem); }
+  from { opacity: 1; transform: translateY(.5rem); }
   to { opacity: 1; transform: translateY(0); }
 }
 
