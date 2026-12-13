@@ -4,7 +4,7 @@ import IconLink2 from "@/components/icons/IconLink2.vue";
 import { useLocale } from "@/composables/useLocale";
 import { normalizePublicUrl } from "@/utils/urls";
 
-const { t } = useLocale();
+const { t, has } = useLocale();
 
 const roleKey = (item, section) => "business." + section + "." + item.id + ".role";
 
@@ -26,12 +26,19 @@ const isInternal = (reference) => String(reference).toLowerCase().includes("inte
           class="h-full"
         >
           <article class="card-motion flex h-full flex-col gap-3 rounded-md border border-border bg-surface p-5">
-            <h3 class="font-semibold text-text">{{ t("business.systems." + item.id + ".title") }}</h3>
+            <div class="flex items-baseline justify-between gap-3">
+              <h3 class="font-semibold text-text">{{ t("business.systems." + item.id + ".title") }}</h3>
+              <span v-if="item.period" class="shrink-0 font-mono text-xs uppercase tracking-wide text-muted">{{ item.period }}</span>
+            </div>
             <p
               v-if="item.status"
               class="w-fit rounded border border-border bg-canvas px-2 py-1 font-mono text-xs uppercase tracking-wide text-muted"
             >{{ t(item.status === "in-development" ? "business.statusDev" : "business.statusLegacy") }}</p>
             <p class="text-sm leading-relaxed text-muted">{{ t("business.systems." + item.id + ".description") }}</p>
+            <p
+              v-if="has('business.systems.' + item.id + '.outcome')"
+              class="text-sm text-accent"
+            >{{ t("business.systems." + item.id + ".outcome") }}</p>
             <div v-if="item.role" class="flex gap-2 text-sm text-muted">
               <span>{{ t("business.roleLabel") }}</span>
               <span>{{ t(roleKey(item, 'systems')) }}</span>

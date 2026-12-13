@@ -2,6 +2,7 @@ export default {
   systems: [
     {
       id: 1,
+      period: "2023 – 2026",
       title: "SISPPPG",
       status: "legacy",
       description: "System for managing graduate programs and research projects, similar to SISTEX but focused on academic programs and project tracking.",
@@ -11,6 +12,7 @@ export default {
     },
     {
       id: 2,
+      period: "2023 – 2026",
       title: "SISTEX",
       description: "University Extension System. Manages projects, plans and activity reports.",
       role: "System Architect / Senior Software Engineer / DevOps",
@@ -19,6 +21,7 @@ export default {
     },
     {
       id: 3,
+      period: "2023 – 2026",
       title: "SIPAE",
       description: "Integrated Student Aid System. Manages scholarships and student benefits.",
       role: "System Architect / Senior Software Engineer / DevOps",
@@ -27,6 +30,7 @@ export default {
     },
     {
       id: 4,
+      period: "2023 – 2026",
       title: "SIDOC",
       description: "Document management and administrative workflow system.",
       role: "Senior Software Engineer / DevOps",
@@ -35,6 +39,7 @@ export default {
     },
     {
       id: 5,
+      period: "2023 – 2026",
       title: "SIGRH",
       description: "Human Resources Management System for academic and technical staff.",
       role: "Senior Software Engineer / DevOps",
@@ -43,6 +48,7 @@ export default {
     },
     {
       id: 6,
+      period: "2023 – 2026",
       title: "SIAC",
       description: "Academic and Cultural Activities System. Manages public courses, workshops and events offered by the university.",
       role: "Senior Software Engineer / DevOps",
@@ -51,6 +57,7 @@ export default {
     },
     {
       id: 7,
+      period: "2023 – 2026",
       title: "SGP",
       description: "Institutional Project Management System.",
       role: "Senior Software Engineer / DevOps",
@@ -58,9 +65,21 @@ export default {
       reference: "Internal system (no public URL)"
     },
     {
+      id: 9,
+      period: "2022 – 2023",
+      title: "SAEB",
+      status: "legacy",
+      description: "Statewide education and citizen-service platforms for the Bahia State Government: SAC Digital service orchestration, FUNDEF court-ordered payments and Atende scheduling.",
+      role: "Backend Engineer",
+      tech: "Laravel, Octane, PostgreSQL, Redis, Docker, Kubernetes, GitLab CI",
+      reference: "Internal system (no public URL)"
+    },
+    {
       id: 8,
+      period: "2026",
       title: "SIIC v2",
       description: "Cultural information and indicators system for Bahia's SECULT",
+      role: "Senior Software Engineer",
       tech: "Laravel 13, TypeScript, Vue",
       reference: "Internal system (no public URL)",
       status: "in-development"

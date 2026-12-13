@@ -329,6 +329,7 @@ export default {
         title: "SISTEX",
         role: "System Architect / Senior Software Engineer / DevOps",
         description: "University Extension System. Manages projects, plans and activity reports.",
+        outcome: "Deployment time down 80% once the suite moved to automated CI/CD.",
       },
       "3": {
         title: "SIPAE",
@@ -357,7 +358,15 @@ export default {
       },
       "8": {
         title: "SIIC v2",
+        role: "Senior Software Engineer",
         description: "New version of SECULT Bahia's cultural information and indicators system: modular design, Clean Architecture and automated quality.",
+        outcome: "Rebuilding the platform on Laravel 13 and Vue, with contract tests on every endpoint.",
+      },
+      "9": {
+        title: "SAEB",
+        role: "Backend Engineer",
+        description: "Statewide education and citizen-service platforms for the Bahia State Government: SAC Digital service orchestration, FUNDEF court-ordered payments and Atende scheduling.",
+        outcome: "API response times down 70% through caching and query refactoring.",
       },
     },
     infra: {

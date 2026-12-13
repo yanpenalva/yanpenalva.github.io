@@ -329,6 +329,7 @@ export default {
         title: "SISTEX",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior / DevOps",
         description: "Sistema de Extensão Universitária. Gerencia projetos, planos e relatórios de atividades.",
+        outcome: "Tempo de deploy 80% menor depois que a suíte passou a usar CI/CD automatizado.",
       },
       "3": {
         title: "SIPAE",
@@ -357,7 +358,15 @@ export default {
       },
       "8": {
         title: "SIIC v2",
+        role: "Engenheiro de Software Sênior",
         description: "Nova versão do sistema de informações e indicadores culturais da SECULT Bahia: design modular, Clean Architecture e qualidade automatizada.",
+        outcome: "Reconstrução da plataforma em Laravel 13 e Vue, com testes de contrato em cada endpoint.",
+      },
+      "9": {
+        title: "SAEB",
+        role: "Engenheiro de Backend",
+        description: "Plataformas estaduais de educação e atendimento ao cidadão para o Governo do Estado da Bahia: orquestração de serviços do SAC Digital, precatórios do FUNDEF e agendamento do Atende.",
+        outcome: "Tempo de resposta das APIs 70% menor com cache e refatoração de consultas.",
       },
     },
     infra: {

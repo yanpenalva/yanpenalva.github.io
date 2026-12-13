@@ -8,7 +8,7 @@ import ProofCard from "@/components/reusable/ProofCard.vue";
 import { isValidHttpUrl, normalizePublicUrl } from "@/utils/urls";
 import OwlAccent from "./OwlAccent.vue";
 
-const { t } = useLocale();
+const { t, has } = useLocale();
 
 const spans = [
   "md:col-span-12 lg:col-span-7",
@@ -32,6 +32,8 @@ const cards = computed(() =>
           title: t(`projects.items.${item.id}.title`),
           problem: t(`projects.items.${item.id}.description`),
           contribution: "",
+          period: "",
+          outcome: "",
           tags: [
             t(`projects.categories.${project.category}`),
             ...(project.language ? [project.language] : [])
@@ -50,6 +52,10 @@ const cards = computed(() =>
           title: t(`business.systems.${item.id}.title`),
           problem: t(`business.systems.${item.id}.description`),
           contribution: t(`business.systems.${item.id}.role`),
+          period: system.period || "",
+          outcome: has(`business.systems.${item.id}.outcome`)
+            ? t(`business.systems.${item.id}.outcome`)
+            : "",
           tags: system.tech
             .split(",")
             .map((tag) => tag.trim())
@@ -88,6 +94,8 @@ const cards = computed(() =>
           :tags="card.tags"
           :href="card.href"
           :evidence-label="card.evidenceLabel"
+          :period="card.period"
+          :outcome="card.outcome"
         />
       </div>
     </div>

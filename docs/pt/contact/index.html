@@ -28,9 +28,34 @@
         } catch (e) {}
     </script>
     <title>Contato — Yan Penalva</title>
-  <script type="module" crossorigin src="/assets/index-kLf90BGo.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DBUic3TT.css">
-</head>
+
+    <style>
+      /* Boot shell: the SPA paints nothing until the bundle parses, so the page
+         keeps its canvas colour and a name placeholder instead of white. */
+      html { background: #f5f4ef; }
+      html.dark { background: #101110; }
+      #app:empty { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+      #app:empty::before {
+        content: "Yan Penalva";
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #555b55;
+      }
+      html.dark #app:empty::before { color: #b4bab4; }
+    </style>
+    <script>
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || (saved !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (_e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-BIWxlzVi.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DBUic3TT.css">
+  </head>
 
 <body>
     <noscript>

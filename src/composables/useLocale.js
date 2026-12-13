@@ -46,6 +46,8 @@ const t = (key, params) => {
   );
 };
 
+const has = (key) => typeof resolve(dicts[locale.value], key) === "string";
+
 export function useLocale() {
-  return { locale, setLocale, t };
+  return { locale, setLocale, t, has };
 }
