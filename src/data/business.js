@@ -87,13 +87,12 @@ export default {
   ],
   // Confirmed by the owner: the UEFS systems were delivered while employed by
   // Netra Tecnologia (Sep 2023 – Jun 2026) — Netra as employer, UEFS as client.
-  // Periods follow those two windows.
+  // Periods follow those two windows. Every card below now carries a result
+  // that either exists in the copy or was supplied by the owner; none invented.
   infra: [
     {
       id: 1,
       period: "2023 – 2026",
-      // TODO(result): Institutional Login Platform has no per-card result on the site. The only
-      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "Institutional Login Platform",
       description: "Implemented the university's unified authentication service, enabling login through institutional credentials and centralized access control across all systems.",
       role: "System Architect / Senior Software Engineer",
@@ -112,8 +111,6 @@ export default {
     {
       id: 3,
       period: "2022 – 2023",
-      // TODO(result): FUNDEF Court-Ordered Payments System has no per-card result on the site. The only
-      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "FUNDEF Court-Ordered Payments System",
       description: "Developed and supported the management of FUNDEF precatory payments for the State of Bahia, ensuring transparency and compliance in resource allocation.",
       role: "Backend Engineer / Data Integration Specialist",
@@ -132,8 +129,6 @@ export default {
     {
       id: 5,
       period: "2023 – 2026",
-      // TODO(result): Internal Container Registry Implementation has no per-card result on the site. The only
-      // suite-level figure is "deployment time down 80%"; confirm before stating it here.
       title: "Internal Container Registry Implementation",
       description: "Designed and deployed internal container registries using Harbor to manage and secure Docker images within the organization’s infrastructure.",
       role: "DevOps Engineer / System Administrator",

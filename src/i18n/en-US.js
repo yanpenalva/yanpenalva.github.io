@@ -383,6 +383,7 @@ export default {
         title: "Institutional Login Platform",
         role: "System Architect / Senior Software Engineer",
         description: "Implemented the university's unified authentication service, enabling login through institutional credentials and centralized access control across all systems.",
+        outcome: "Login unified with the university’s Active Directory: user data and access rights across systems came from one identity source.",
       },
       "2": {
         title: "SAC Bahia API Orchestration",
@@ -394,6 +395,7 @@ export default {
         title: "FUNDEF Court-Ordered Payments System",
         role: "Backend Engineer / Data Integration Specialist",
         description: "Developed and supported the management of FUNDEF precatory payments for the State of Bahia, ensuring transparency and compliance in resource allocation.",
+        outcome: "Payment and data flow of the FUNDEF court-ordered transfers owed to the State of Bahia: amounts, beneficiaries and payment records in one system.",
       },
       "4": {
         title: "CI/CD Pipelines Modernization",
@@ -405,6 +407,7 @@ export default {
         title: "Internal Container Registry Implementation",
         role: "DevOps Engineer / System Administrator",
         description: "Designed and deployed internal container registries using Harbor to manage and secure Docker images within the organization’s infrastructure.",
+        outcome: "Institutional container registry: the images that matter centralized in one private registry instead of scattered across environments.",
       },
     },
   },

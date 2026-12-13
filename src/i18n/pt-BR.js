@@ -385,6 +385,7 @@ export default {
         title: "Plataforma de Login Institucional",
         role: "Arquiteto de Sistemas / Engenheiro de Software Sênior",
         description: "Implantei o serviço de autenticação unificado da universidade, possibilitando o login com credenciais institucionais e o controle de acesso centralizado em todos os sistemas.",
+        outcome: "Login unificado com o Active Directory da universidade: dados e permissões de acesso nos sistemas passaram a vir de uma única fonte de identidade.",
       },
       "2": {
         title: "Orquestração das APIs do SAC Bahia",
@@ -396,6 +397,7 @@ export default {
         title: "Sistema de Pagamento dos Precatórios do FUNDEF",
         role: "Engenheiro de Backend / Especialista em Integração de Dados",
         description: "Desenvolvi e apoiei a gestão dos pagamentos de precatórios do FUNDEF para o Estado da Bahia, garantindo transparência e conformidade na alocação de recursos.",
+        outcome: "Fluxo de pagamento e de dados dos precatórios do FUNDEF devidos ao Estado da Bahia: valores, beneficiários e registros de pagamento em um só sistema.",
       },
       "4": {
         title: "Modernização de Pipelines de CI/CD",
@@ -407,6 +409,7 @@ export default {
         title: "Implementação de Registro Interno de Contêineres",
         role: "Engenheiro DevOps / Administrador de Sistemas",
         description: "Projetei e implantei registros internos de contêineres usando Harbor para gerenciar e proteger imagens Docker na infraestrutura da organização.",
+        outcome: "Registry institucional de contêineres: as imagens importantes centralizadas em um registro privado, em vez de dispersas entre ambientes.",
       },
     },
   },
