@@ -314,7 +314,7 @@ export default {
   },
   business: {
     enterpriseTitle: "Projetos Corporativos",
-    enterpriseHint: "Sistemas corporativos. Os sistemas da UEFS foram entregues enquanto empregado pela Netra Tecnologia (set/2023 – jun/2026): Netra como empregadora, UEFS como cliente.",
+    enterpriseHint: "Sistemas corporativos. Entregues na UEFS enquanto empregado pela Netra Tecnologia (set/2023 – jun/2026) — Netra como empregadora, UEFS como cliente. UEFS: 8.386 matrículas na graduação em 36 cursos (Censo 2024).",
     infraTitle: "Projetos de Infraestrutura e API",
     infraHint: "Principais contribuições em modernização de sistemas, autenticação e orquestração de APIs",
     roleLabel: "Cargo:",

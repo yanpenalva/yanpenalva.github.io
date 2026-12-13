@@ -312,7 +312,7 @@ export default {
   },
   business: {
     enterpriseTitle: "Enterprise Projects",
-    enterpriseHint: "Enterprise systems. The UEFS systems were delivered while employed by Netra Tecnologia (Sep 2023 – Jun 2026): Netra as employer, UEFS as client.",
+    enterpriseHint: "Enterprise systems. Delivered at UEFS while employed by Netra Tecnologia (Sep 2023 – Jun 2026) — Netra as employer, UEFS as client. UEFS: 8,386 undergraduate enrolments across 36 courses (Censo 2024).",
     infraTitle: "Infrastructure & API Projects",
     infraHint: "Key contributions to system modernization, authentication, and API orchestration",
     roleLabel: "Role:",

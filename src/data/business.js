@@ -93,6 +93,8 @@ export default {
   // The 43 programs and 122 projects in the SISTEX card are from UEFS/PROEX
   // (https://www.uefs.br/modules/conteudo/conteudo.php?conteudo=76).
   // The suite-level "80% deploy" figure stays on the CI/CD Infrastructure card.
+  // The 8,386 enrolments / 36 courses in the section hint are from the Censo da
+  // Educação Superior 2024 (INEP), the figure the university reports publicly.
   infra: [
     {
       id: 1,
