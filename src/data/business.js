@@ -85,10 +85,9 @@ export default {
       status: "in-development"
     }
   ],
-  // TODO: the periods below come from the PRODEB (Feb 2022 – Sep 2023, Jun 2026 –)
-  // and Netra (Sep 2023 – Jun 2026) windows on the experience timeline. The site
-  // does not state, per case, which employer ran it or whether UEFS was the client
-  // of Netra — confirm the relationship and replace this comment with the real text.
+  // Periods follow the employment windows on the experience timeline: PRODEB
+  // (Feb 2022 – Sep 2023, Jun 2026 –) and Netra (Sep 2023 – Jun 2026), which
+  // delivered the UEFS systems with UEFS as the client.
   infra: [
     {
       id: 1,
