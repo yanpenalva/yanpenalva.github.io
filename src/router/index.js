@@ -49,7 +49,7 @@ const router = createRouter({
   },
 });
 
-const SITE_URL = "https://penalva.me";
+const SITE_URL = "https://www.penalva.me";
 const { locale, setLocale, t } = useLocale();
 
 const pathForLocale = (routePath, targetLocale) => {
